@@ -70,4 +70,13 @@ npm run dev
 npm run build
 ```
 
-6. Deploy the contents of `dist`folder wherever you want.
+6. Deploy the contents of `dist` folder wherever you want. For GitHub pages:
+
+```bash
+# install
+$ npm install gh-pages --save-dev
+
+# usage
+$ npx gh-pages -d dist
+```
+

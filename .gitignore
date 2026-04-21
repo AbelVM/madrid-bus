@@ -1,4 +1,4 @@
 node_modules/
 notes.md
-data/
-data_raw/
+/data/
+/data_raw/
