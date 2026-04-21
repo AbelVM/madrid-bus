@@ -74,9 +74,9 @@ npm run build
 
 ```bash
 # install
-$ npm install gh-pages --save-dev
+$ npm install push-dir --save-dev
 
 # usage
-$ npx gh-pages -d dist
+$ npx push-dir --dir=dist --branch=gh-pages
 ```
 
